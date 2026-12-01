@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="baskaistanbulyok.com — 4B Kuantum Hiper-Yüzey SDF Raymarching ve 12-Bant Kromatik Kırılma Sahnesi.">
+  <title>baskaistanbulyok.com · 4B Kuantum Raymarching Sahnesi</title>
+  <link rel="stylesheet" href="./kuantum.css">
+  <script defer src="./kuantum_sahne.js"></script>
+</head>
+<body>
+  <div class="kabuk">
+    <header class="ust-bar">
+      <a class="marka" href="./index.html">
+        <img src="./vektor.svg" alt="baskaistanbulyok.com amblem">
+        <span>baskaistanbulyok.com</span>
+      </a>
+      <nav class="gezinti" aria-label="Zirve basamakları">
+        <a href="./index.html">Zirve Galeri</a>
+        <a class="aktif" href="./sahne.html">4B Raymarching</a>
+        <a href="./ar.html">Holodeck Ötesi-AR</a>
+        <a href="./oyun.html">Kuantum Izgara</a>
+      </nav>
+    </header>
+
+    <div class="spektrum-12" aria-hidden="true"></div>
+
+    <section class="sahne-kart" aria-label="4B Hiper-Kristal Işık Alanı">
+      <canvas id="ray-canvas" class="tam-sahne" width="960" height="540"></canvas>
+      <div class="hud-katman">
+        <div class="hud-etiket">
+          <strong id="gpu-durum">Motor: navigator.gpu WebGPU + webgl2 SDF Raymarcher</strong>
+          <span>Sürükle: 360° Yörünge · Tekerlek: Yakınlaş · 12-Bant Prizmatik Kırılma</span>
+        </div>
+        <div class="hud-etiket">
+          <strong id="fps-durum">60 FPS · Canlı Işık Alanı</strong>
+          <span>Kromatik İndis &amp; Aynalı Dalga Zemini</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="kontrol-panel" aria-label="Gerçek zamanlı fizik ve optik kontrolleri">
+      <div class="ayar-kutu">
+        <label for="w-slider">4B Hiper-Kesit Açısı (W-Boyutu)</label>
+        <input id="w-slider" type="range" min="0" max="6.28" step="0.02" value="0.85">
+      </div>
+      <div class="ayar-kutu">
+        <label for="disp-slider">12-Bant Prizma Kırılması (Dispersiyon)</label>
+        <input id="disp-slider" type="range" min="0.2" max="3.8" step="0.05" value="1.85">
+      </div>
+      <div class="ayar-kutu">
+        <label for="morph-slider">Akışkan Kaynaşma (smin Boole)</label>
+        <input id="morph-slider" type="range" min="0.08" max="0.95" step="0.02" value="0.42">
+      </div>
+      <div class="dugme-grup">
+        <button type="button" class="kuantum-btn aktif" data-geom="0">Hiper-Torus</button>
+        <button type="button" class="kuantum-btn ikincil" data-geom="1">Harmonik Rezonatör</button>
+        <button type="button" class="kuantum-btn ikincil" data-geom="2">Metamateryal Kafes</button>
+        <button type="button" class="kuantum-btn ikincil" id="pause-btn">Zamanı Dondur</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

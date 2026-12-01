@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="baskaistanbulyok.com — Arttırılmış Gerçeklik Ötesi Off-Axis Holodeck Işık Alanı Portalı ve WebXR Uzamsal Çapa.">
+  <title>baskaistanbulyok.com · Ötesi-AR Holodeck Işık Alanı Portalı</title>
+  <link rel="stylesheet" href="./kuantum.css">
+  <script defer src="./kuantum_ar.js"></script>
+</head>
+<body>
+  <div class="kabuk">
+    <header class="ust-bar">
+      <a class="marka" href="./index.html">
+        <img src="./vektor.svg" alt="baskaistanbulyok.com amblem">
+        <span>baskaistanbulyok.com</span>
+      </a>
+      <nav class="gezinti" aria-label="Zirve basamakları">
+        <a href="./index.html">Zirve Galeri</a>
+        <a href="./sahne.html">4B Raymarching</a>
+        <a class="aktif" href="./ar.html">Holodeck Ötesi-AR</a>
+        <a href="./oyun.html">Kuantum Izgara</a>
+      </nav>
+    </header>
+
+    <div class="spektrum-12" aria-hidden="true"></div>
+
+    <section id="ar-yok" class="sahne-kart" aria-label="Off-Axis Anamorfik Holodeck Derinlik Portalı">
+      <canvas id="holodeck-canvas" class="tam-sahne" width="960" height="520"></canvas>
+      <div class="hud-katman">
+        <div class="hud-etiket">
+          <strong id="xr-durum">Uzamsal Algı: navigator.xr.isSessionSupported('immersive-ar') + Off-Axis Holodeck</strong>
+          <span>Başınızı/imleci veya telefon eğimini hareket ettirin: 9 derinlik katmanı cam arkasında gerçek paralaks üretir.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="kontrol-panel" aria-label="Ötesi-AR Holodeck ve Akustik Kontrolleri">
+      <div class="ayar-kutu">
+        <label for="derinlik-slider">Anamorfik Pencere Derinlik Çarpanı</label>
+        <input id="derinlik-slider" type="range" min="0.3" max="2.6" step="0.05" value="1.35">
+      </div>
+      <div class="ayar-kutu">
+        <label for="girisim-slider">Holografik Girişim Saçakları (Fringe)</label>
+        <input id="girisim-slider" type="range" min="0.0" max="1.5" step="0.05" value="0.65">
+      </div>
+      <div class="dugme-grup">
+        <button type="button" class="kuantum-btn" id="xr-baslat-btn">WebXR Uzamsal Portalı Başlat</button>
+        <button type="button" class="kuantum-btn ikincil" id="ses-btn">Uzamsal Akustik Rezonansı Aç</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

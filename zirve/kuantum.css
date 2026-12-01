@@ -1,0 +1,87 @@
+/* Grape Soda (#9334EA) & Electric Dream 12-Bant Kuantum Işık Alanı Tasarım Sistemi — Katı CSP */
+:root {
+  --bg: #070410;
+  --panel: rgba(19, 11, 38, 0.82);
+  --card: rgba(31, 17, 61, 0.76);
+  --ink: #f4e8ff;
+  --muted: #c085fd;
+  --soft: #d8c4f8;
+  --grape: #9334ea;
+  --deep: #6b22a8;
+  --night: #2e1165;
+  --cyan: #00f5d4;
+  --sky: #00bbfa;
+  --amber: #f5b700;
+  --rose: #f15bb5;
+  --line: rgba(192, 133, 253, 0.28);
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 15%, #1d0c40, #070410 72%);
+  color: var(--ink);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.54;
+  overflow-x: hidden;
+}
+.kabuk { width: min(1240px, calc(100% - 28px)); margin: 0 auto; padding: 18px 0 56px; display: flex; flex-direction: column; gap: 16px; }
+.ust-bar {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+  padding: 12px 18px; border-radius: 999px; background: var(--panel); border: 1px solid var(--line);
+  backdrop-filter: blur(16px);
+}
+.marka { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 800; letter-spacing: 0.06em; }
+.marka img { width: 30px; height: 30px; border-radius: 8px; }
+.gezinti { display: flex; flex-wrap: wrap; gap: 8px; }
+.gezinti a {
+  color: var(--soft); text-decoration: none; font-size: 0.84rem; font-weight: 700;
+  padding: 6px 13px; border-radius: 999px; border: 1px solid var(--line); background: rgba(11, 6, 24, 0.65);
+}
+.gezinti a:hover, .gezinti a.aktif { background: var(--grape); color: #ffffff; border-color: var(--muted); }
+.sahne-kart {
+  position: relative; border-radius: 22px; overflow: hidden; border: 1px solid var(--line);
+  background: #05020c; box-shadow: 0 22px 60px rgba(5, 2, 12, 0.75);
+}
+canvas.tam-sahne { width: 100%; height: min(68vh, 560px); display: block; cursor: grab; touch-action: none; }
+canvas.tam-sahne:active { cursor: grabbing; }
+.hud-katman {
+  position: absolute; top: 14px; left: 14px; right: 14px; display: flex; justify-content: space-between;
+  align-items: flex-start; flex-wrap: wrap; gap: 10px; pointer-events: none;
+}
+.hud-etiket {
+  pointer-events: auto; padding: 8px 13px; border-radius: 12px; background: rgba(10, 5, 22, 0.78);
+  border: 1px solid var(--line); backdrop-filter: blur(12px); font-size: 0.78rem; color: var(--soft);
+}
+.hud-etiket strong { color: var(--cyan); display: block; font-size: 0.84rem; }
+.kontrol-panel {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px;
+  padding: 16px; border-radius: 18px; background: var(--panel); border: 1px solid var(--line);
+}
+.ayar-kutu { display: flex; flex-direction: column; gap: 5px; font-size: 0.8rem; color: var(--soft); }
+.ayar-kutu input[type="range"] { width: 100%; accent-color: var(--grape); cursor: pointer; }
+.dugme-grup { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+button.kuantum-btn, a.kuantum-btn {
+  appearance: none; cursor: pointer; font: inherit; font-size: 0.82rem; font-weight: 700;
+  padding: 9px 15px; border-radius: 11px; border: 1px solid var(--muted);
+  background: linear-gradient(135deg, var(--grape), var(--deep)); color: #ffffff; text-decoration: none;
+}
+button.kuantum-btn.ikincil, a.kuantum-btn.ikincil { background: var(--card); border-color: var(--line); color: var(--ink); }
+button.kuantum-btn.aktif { background: linear-gradient(135deg, var(--rose), var(--grape)); border-color: #ffffff; }
+.izgara-kartlar { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 14px; }
+.kart {
+  padding: 18px; border-radius: 18px; background: var(--card); border: 1px solid var(--line);
+  display: flex; flex-direction: column; justify-content: space-between; gap: 10px;
+  text-decoration: none; color: var(--ink); transition: transform 0.18s ease, border-color 0.18s ease;
+}
+.kart:hover { transform: translateY(-4px); border-color: var(--cyan); }
+.kart h2, .kart h3 { font-size: 1.08rem; color: var(--ink); }
+.kart p { font-size: 0.86rem; color: var(--soft); }
+.spektrum-12 {
+  height: 5px; border-radius: 999px;
+  background: linear-gradient(90deg, #f4e8ff, #c085fd, #9334ea, #6b22a8, #2e1165, #00f5d4, #00bbfa, #4460ef, #f15bb5, #d91e36, #f04a2b, #f5b700);
+}
+.oyun-duzen { display: grid; grid-template-columns: 1fr 290px; gap: 16px; align-items: start; }
+@media (max-width: 900px) { .oyun-duzen { grid-template-columns: 1fr; } }
+.yon-pedi { display: grid; grid-template-columns: repeat(3, 56px); gap: 8px; justify-content: center; margin-top: 10px; }
+.yon-pedi button { height: 52px; border-radius: 12px; font-size: 1.1rem; font-weight: 800; background: var(--card); color: var(--ink); border: 1px solid var(--line); cursor: pointer; }
+.yon-pedi button:active { background: var(--grape); }

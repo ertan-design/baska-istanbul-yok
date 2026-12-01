@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-labelledby="t d">
+  <title id="t">baskaistanbulyok.com — Kuantum Spektral Vektor Amblemi</title>
+  <desc id="d">baskaistanbulyok.com Grape Soda ve 12-bant genis spektrum vektor muhru.</desc>
+  <defs>
+    <linearGradient id="gs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4E8FF"/>
+      <stop offset="26%" stop-color="#C085FD"/>
+      <stop offset="54%" stop-color="#9334EA"/>
+      <stop offset="78%" stop-color="#6B22A8"/>
+      <stop offset="100%" stop-color="#2E1165"/>
+    </linearGradient>
+    <linearGradient id="ed" x1="0%" y1="50%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="25%" stop-color="#00BBFA"/>
+      <stop offset="50%" stop-color="#4460EF"/>
+      <stop offset="75%" stop-color="#9B5DE6"/>
+      <stop offset="100%" stop-color="#F15BB5"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="604" height="604" rx="76" fill="#0B0618" stroke="#9334EA" stroke-width="4"/>
+  <circle cx="320" cy="290" r="198" fill="none" stroke="url(#ed)" stroke-width="12" stroke-dasharray="72 14"/>
+  <polygon points="320,118 476,248 418,434 222,434 164,248" fill="url(#gs)" stroke="#F4E8FF" stroke-width="3"/>
+  <circle cx="320" cy="290" r="42" fill="#2E1165" stroke="#00F5D4" stroke-width="4"/>
+  <circle cx="320" cy="290" r="12" fill="#F4E8FF"/>
+  <rect x="150" y="482" width="340" height="6" rx="3" fill="url(#ed)"/>
+  <text x="320" y="530" text-anchor="middle" fill="#F4E8FF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="2">BASKAISTANBULYOK.COM</text>
+  <text x="320" y="558" text-anchor="middle" fill="#C085FD" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="4">12-BANT KUANTUM ISIK ALANI</text>
+</svg>

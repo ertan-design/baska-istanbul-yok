@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="baskaistanbulyok.com — Kuantum Boulderdash deterministik hücresel otomata ve yerçekimi tersleme simülatörü.">
+  <title>baskaistanbulyok.com · Kuantum Boulderdash Fizik Arenası</title>
+  <link rel="stylesheet" href="./kuantum.css">
+  <script defer src="./kuantum_oyun.js"></script>
+</head>
+<body>
+  <div class="kabuk">
+    <header class="ust-bar">
+      <a class="marka" href="./index.html">
+        <img src="./vektor.svg" alt="baskaistanbulyok.com amblem">
+        <span>baskaistanbulyok.com</span>
+      </a>
+      <nav class="gezinti" aria-label="Zirve basamakları">
+        <a href="./index.html">Zirve Galeri</a>
+        <a href="./sahne.html">4B Raymarching</a>
+        <a href="./ar.html">Holodeck Ötesi-AR</a>
+        <a class="aktif" href="./oyun.html">Kuantum Izgara</a>
+      </nav>
+    </header>
+
+    <div class="oyun-duzen">
+      <section class="sahne-kart">
+        <canvas id="boulder-canvas" class="tam-sahne" width="720" height="480"></canvas>
+      </section>
+
+      <aside class="kontrol-panel">
+        <div class="ayar-kutu">
+          <strong id="skor-etiket">Kristal: 0 · Kalan: 0</strong>
+          <span id="seviye-etiket">Seviye 1 · Yerçekimi: Aşağı ↓</span>
+          <p>Her hücrede tek nesne ve sabit tarama sırası (requestAnimationFrame · keydown · pointerdown). Tüm mor kristalleri toplayıp çıkış kapısına ulaşın.</p>
+        </div>
+        <div class="yon-pedi" role="group" aria-label="Dokunmatik yön pedi">
+          <span></span><button type="button" data-move="U">↑</button><span></span>
+          <button type="button" data-move="L">←</button><button type="button" data-move="D">↓</button><button type="button" data-move="R">→</button>
+        </div>
+        <div class="dugme-grup">
+          <button type="button" class="kuantum-btn" id="grav-btn">Yerçekimini Ters Çevir (Boşluk)</button>
+          <button type="button" class="kuantum-btn ikincil" id="reset-btn">Seviyeyi Yenile</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

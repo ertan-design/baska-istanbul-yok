@@ -1,7 +1,8 @@
 # baskaistanbulyok.com
 
-> Baska Istanbul Yok · Bogaz Kuantum: Iki kitanin arakesitinde biyolüminesans akinti ve zaman-otesi kopru.
+> baskaistanbulyok.com — 4B Kuantum SDF Raymarching, Off-Axis Holodeck Işık Alanı ve 12-bant geniş gamut etkileşimli deneyim merkezi.
 
 ## Sayfalar
-- [Ana sayfa](https://baskaistanbulyok.com/)
-- [4B AR Otesi Uzamsal Portal](https://baskaistanbulyok.com/uzay/)
+
+- [Ana sayfa](https://baskaistanbulyok.com/): Birincil uygulama ve etkileşim sahnesi.
+- [Zirve Kuantum Galerisi](https://baskaistanbulyok.com/zirve/): 4B Raymarching, Ötesi-AR Holodeck ve Boulderdash arenası.
